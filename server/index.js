@@ -51,7 +51,7 @@ function saveDocuments(documents) {
 }
 
 // Health check
-app.get("/", (req, res) => {
+app.get("/health", (req, res) => {
   res.json({ message: "DocSpace API is running!" });
 });
 
