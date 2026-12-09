@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://docspace.ethiodeploy.app/api";
 const USER = "noor@example.com";
 
 function App() {

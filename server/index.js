@@ -188,7 +188,19 @@ app.post("/api/upload", upload.single("file"), (req, res) => {
     }
   }
 });
+// Serve React frontend
+app.use(express.static(path.join(process.cwd(), "dist")));
 
+// React app fallback
+app.use((req, res, next) => {
+  if (req.method === "GET" && !req.path.startsWith("/api/")) {
+    return res.sendFile(
+      path.join(process.cwd(), "dist", "index.html")
+    );
+  }
+
+  next();
+});
 // Error handling
 app.use((err, req, res, next) => {
   console.error(err.message);
