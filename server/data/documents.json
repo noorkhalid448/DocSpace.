@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1796809709569",
+    "title": "Untitled document",
+    "content": "<h1><br></h1>",
+    "owner": "noor@example.com",
+    "sharedWith": [],
+    "updatedAt": "2026-12-09T09:53:03.577Z"
+  },
+  {
+    "id": "1796809963404",
+    "title": "Untitled document",
+    "content": "",
+    "owner": "noor@example.com",
+    "sharedWith": [],
+    "updatedAt": "2026-12-09T09:52:49.858Z"
+  },
+  {
+    "id": "1796810306995",
+    "title": "My document",
+    "content": "My first DocSpace test document.\nThis file is uploaded to test the import feature.",
+    "owner": "noor@example.com",
+    "sharedWith": [
+      "test@example.com"
+    ],
+    "updatedAt": "2026-12-09T10:01:38.362Z"
+  }
+]
